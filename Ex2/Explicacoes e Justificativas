@@ -1,0 +1,25 @@
+Usei o aria-label na navegação e no botão para deixar suas funções bem claras.
+
+Usei o aria-labelledby para conectar as seções e artigos aos seus títulos.
+
+Usei o aria-describedby no botão para ele apontar para o parágrafo que tem como função, explicar o framework.
+
+<header> Representa o cabeçalho do site.
+
+<nav> Representa a navegação principal
+
+<ul> Organiza os links..
+
+<main> Representa o conteúdo principal.
+
+<section> Representa as seções.
+
+<article> Representa cada notícia.
+
+<aside> Representa uma dica ou informação extra.
+
+<footer> Mostra as informações finais que ficam na parte inferior do site.
+
+<h1> Representam os títulos
+<h2> Representam as seções
+<h3> Representam os artigos
